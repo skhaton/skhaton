@@ -1,24 +1,30 @@
 # 👋 Hi, I'm Sharika Khaton!
-### 🎓 Sophomore at Barnard College of Columbia University, studying Computer Science
-### 🔭 Aspiring Software Engineer passionate about UI/UX, Frontend Development, and Product Management. 
 
-I'm passionate about app development and website building, and I love art–whether that's painting, graphic designing, and DIY projects. The intersection between technology and art intrigues me. I hope I can continue to build new solutions for an easier and more affordable life using her creativity in the future. (Ask me about growing my technical skills and leadership as a [Break Through Tech Fellow](https://www.breakthroughtech.org/)!) Currently, I'm working on building an AI-powered dashboard that analyzes customer conversations to idenitufy trending banking products and sentiment patterns. I’m looking to leverage and grow my skills in an internship where I contribute to exciting projects and learn from industry professionals–got any leads? Let me know!
+### 🎓 Junior studying Computer Science at Barnard College, Columbia University
+### 🔭 Aspiring Software Engineer interested in Frontend Development, UI/UX, and Product Management
+
+I love building apps and websites that solve real-world problems and make everyday life easier and more accessible. Outside of code, I explore my creative side through painting, graphic design, and DIY projects.
+
+As a Break Through Tech Fellow, I grew my technical and collaboration skills. I'm looking for opportunities to combine that foundation with creativity to develop thoughtful, user-centered products.
 
 ## 🎯 Featured Project: Voice of the Customer 2.0: AI-Driven Listening for Strategic Banking Insights (Stealth Company)
-- **What We Did:**
-Designed and built an AI-powered system to extract strategic insights from public digital converstaions about banking products. We collected and analyzed large-scale social media data (Reddit posts) to identify customer sentiment, recurring themes, and pain points. The project focused on transforming unstructured, real-world data into actionable insights for product and business decision-making.
-- **Tools:** Python, Hugging Face (RoBERTa-BERT), scikit-learn, Flutter, AWS, GitHub, Google Colab (collaborative development & model experimentation), Figma, Notion, Google Drive (product design, documentation, and project management 
-- **Result:** Developed a ROBERTA-BERT based NLP model to analyze Reddit banking discussions, achieving a **67% F1 score**, and generating the **top five actionable customer insights**.  
-Curious? See the full project here (https://github.com/yasminkabir/stealthbanking).
+**What we did:** Built an AI-powered system that collects and analyzes Reddit discussions about banking products, turning unstructured data into insights on customer sentiment, recurring themes, and pain points to inform product and business decisions.
+**Results:** Developed a RoBERTa-based NLP model that achieved a **67% F1 score** and generated the **top five actionable customer insights**.
+**Tools:** Python, Hugging Face (RoBERTa), scikit-learn, Flutter, AWS, GitHub, Google Colab, Figma, Notion, Google Drive
 
-## 🛠 Tech Stack:
-- Languages: Python, Java, C
-- Data Science: Pandas, NumPy, scikit-learn, TensorFlow
-- Tools: Jupyter Notebooks, Google Colab, Git, GitHub, Xcode
+Curious? Check out the full project!
+
+## 🛠 Tech Stack
+Languages: Python, Java, C, C++, HTML, CSS, JavaScript
+Frontend & Backend: React, Next.js, Node.js, Tailwind CSS
+Developer Tools: Git/GitHub, Google Colab, VS Code, IntelliJ, Jupyter Notebooks, Xcode
+Data Science & Machine Learning: Pandas, NumPy, Matplotlib, scikit-learn, TensorFlow, Hugging Face
+Databases: Supabase
 
 ## 📫 How to Reach Me:
 - Email: Sharika Khaton
 - LinkedIn: www.linkedin.com/in/sharikakhaton
 
-## ✨ Fun Fact:
-I know about 6 languages: English, Bengali, Hindi, Urdu, Spanish, and Arabic
+## ✨ Fun Facts
+🌍 I know 6 languages: English, Bengali, Hindi, Urdu, Spanish, and Arabic
+🥧 I once memorized 300 digits of pi
