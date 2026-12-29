@@ -16,9 +16,13 @@ Curious? Check out the full project!
 
 ## 🛠 Tech Stack
 Languages: Python, Java, C, C++, HTML, CSS, JavaScript
+
 Frontend & Backend: React, Next.js, Node.js, Tailwind CSS
+
 Developer Tools: Git/GitHub, Google Colab, VS Code, IntelliJ, Jupyter Notebooks, Xcode
+
 Data Science & Machine Learning: Pandas, NumPy, Matplotlib, scikit-learn, TensorFlow, Hugging Face
+
 Databases: Supabase
 
 ## 📫 How to Reach Me:
