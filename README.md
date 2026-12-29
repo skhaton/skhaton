@@ -27,4 +27,4 @@ Databases: Supabase
 
 ## ✨ Fun Facts
 🌍 I know 6 languages: English, Bengali, Hindi, Urdu, Spanish, and Arabic
-🥧 I once memorized 300 digits of pi
+🥧 I once memorized 300 digits of pi 
