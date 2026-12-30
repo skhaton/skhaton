@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Sharika Khaton!
 
 ### 🎓 Junior studying Computer Science at Barnard College, Columbia University
-### 🔭 Aspiring Software Engineer interested in Frontend Development, UI/UX, and Product Management
+### 🔭 Aspiring Software Engineer passionate about Frontend Development, UI/UX Design, and Product Management
 
 I love building apps and websites that solve real-world problems and make everyday life easier and more accessible. Outside of coding, I explore my creative side through painting, graphic design, and DIY projects.
 
