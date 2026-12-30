@@ -15,7 +15,7 @@ As a [Break Through Tech Fellow](https://www.breakthroughtech.org/), I developed
 
 **Tools:** Python, Hugging Face (RoBERTa), scikit-learn, Flutter, AWS, GitHub, Google Colab, Figma, Notion, and Google Drive.
 
-Curious? Check out the [full project here](https://github.com/yasminkabir/stealthbanking)!
+Curious? Check out the [full project here](https://github.com/skhaton/voice-of-customer-ai)!
 
 ## 🛠 Tech Stack
 
